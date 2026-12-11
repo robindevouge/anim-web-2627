@@ -1,4 +1,4 @@
-# IDD - web anim boilerplate V2
+# IDD - web anim boilerplate V3
 
 This boilerplate aims to replicate a basic setup like CodePen used to offer to allow us to whip up some small tryouts and exercises in a pinch.
 

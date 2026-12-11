@@ -1,3 +1,5 @@
+/* Default styles unrelated to the exercise, edit as needed */
+
 html {
 	box-sizing: border-box;
 
@@ -13,4 +15,10 @@ body {
 	background: #f6f4f3;
 	font-family: 'Helvetica Neue', 'Helvetica', sans-serif;
 	color: #202024;
+
+	/* Center children */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100svh;
 }
