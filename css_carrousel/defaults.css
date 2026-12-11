@@ -1,0 +1,16 @@
+html {
+	box-sizing: border-box;
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: inherit;
+	}
+}
+
+body {
+	margin: 0;
+	background: #f6f4f3;
+	font-family: 'Helvetica Neue', 'Helvetica', sans-serif;
+	color: #202024;
+}

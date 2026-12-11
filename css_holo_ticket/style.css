@@ -1,0 +1,109 @@
+/* Default body style to center children (remove if necessary) */
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100svh;
+}
+
+/* Your styles below */
+
+::selection {
+	background-color: transparent;
+}
+
+.ticket__container {
+	--pointer-x: 50%;
+	--pointer-y: 50%;
+	--rotation-x: 0;
+	--rotation-y: 0;
+
+	transform-style: preserve-3d;
+	perspective: 600px;
+	padding: 5%;
+}
+
+.ticket {
+	height: 80vh;
+	aspect-ratio: 518/1250;
+	overflow: hidden;
+	position: relative;
+	pointer-events: none;
+
+	transform: rotateX(var(--rotation-x)) rotateY(var(--rotation-y));
+}
+
+.ticket__img,
+.ticket__gradient,
+.ticket__foil,
+.ticket__glare {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.ticket__img {
+	img {
+		width: 100%;
+	}
+}
+
+.ticket__gradient,
+.ticket__foil {
+	mask-image: url(./img/github.webp);
+	mask-size: 10%;
+	mask-repeat: repeat;
+	mask-mode: luminance;
+}
+
+.ticket__gradient {
+	background-image: linear-gradient(
+		135deg,
+		#ff7773 2%,
+		#ffed5f 13%,
+		#a8ff5f 24%,
+		#83fff7 39%,
+		#77dddf 48%,
+		#7894ff 59%,
+		#d17cf2 63%,
+		#ff7773 77%
+	);
+	mix-blend-mode: hue;
+	opacity: 0.5;
+}
+
+.ticket__foil {
+	background-image: linear-gradient(
+		315deg,
+		#131415 0%,
+		#8fa3a3 6%,
+		#a2a3a3 10%,
+		#141414 25%,
+		#8fa3a3 33%,
+		#a4a6a6 35%,
+		#252526 41%,
+		#a1a1a1 52%,
+		#7c7d7d 61%,
+		#131415 66%,
+		#a6a6a6 74%,
+		#a3a3a3 80%,
+		#131415 86%,
+		#a1a1a1 90%,
+		#131415 100%
+	);
+	mix-blend-mode: plus-lighter;
+	opacity: 0.2;
+}
+
+.ticket__glare {
+	background-image: radial-gradient(
+		farthest-corner circle at var(--pointer-x) var(--pointer-y),
+		hsla(0, 0%, 100%, 0.8) 10%,
+		hsla(0, 0%, 100%, 0.65) 20%,
+		hsla(0, 0%, 0%, 0.5) 90%
+	);
+	mix-blend-mode: overlay;
+	filter: contrast(1.5);
+}

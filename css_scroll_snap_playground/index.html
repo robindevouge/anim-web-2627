@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Anim web</title>
+
+		<link rel="stylesheet" href="./defaults.css" />
+		<link rel="stylesheet" href="./style.css" />
+		<script src="./script.js" defer></script>
+	</head>
+	<body>
+		<section class="section">
+			<div class="section__container">
+				<h1>Scroll snap playground</h1>
+			</div>
+		</section>
+
+		<section class="section" id="scroll-vertical">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Scroll vertical</h2>
+					<p class="description__body"><code>scroll-snap-type: y mandatory;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="scroll-horizontal">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Scroll horizontal</h2>
+					<p class="description__body"><code>scroll-snap-type: x mandatory;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="scroll-both">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Scroll bi-directionnel</h2>
+					<p class="description__body"><code>scroll-snap-type: both mandatory;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="align-start">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Alignement: start</h2>
+					<p class="description__body"><code>scroll-snap-align: start;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="align-center">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Alignement: center</h2>
+					<p class="description__body"><code>scroll-snap-align: center;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="align-end">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Alignement: end</h2>
+					<p class="description__body"><code>scroll-snap-align: end;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="stop-always">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Arrêt forcé</h2>
+					<p class="description__body"><code>scroll-snap-stop: always;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="scroll-padding">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Scroll padding</h2>
+					<p class="description__body"><code>scroll-padding: 50px;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="scroll-margin">
+			<div class="section__container">
+				<div class="description">
+					<h2 class="description__title">Scroll margin</h2>
+					<p class="description__body">Sur le bloc 3 : <code>scroll-margin: 50px;</code></p>
+				</div>
+				<div class="scroll__container">
+					<div class="scroll__child">1</div>
+					<div class="scroll__child">2</div>
+					<div class="scroll__child">3</div>
+					<div class="scroll__child">4</div>
+					<div class="scroll__child">5</div>
+					<div class="scroll__child">6</div>
+				</div>
+			</div>
+		</section>
+	</body>
+</html>

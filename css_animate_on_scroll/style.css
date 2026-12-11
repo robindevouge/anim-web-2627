@@ -1,0 +1,129 @@
+/* Default body style to center children (remove if necessary) */
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	/* height: 100svh; */
+}
+
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 10;
+
+	background-color: white;
+	width: 100%;
+	padding: 50px 24px 0;
+
+	font-size: 32px;
+
+	animation: collapse ease both;
+	animation-timeline: scroll();
+	animation-range: 0px 200px;
+
+	box-sizing: border-box;
+
+	.progress {
+		position: absolute;
+		top: 12px;
+		left: 12px;
+		width: calc(100% - 24px);
+		height: 12px;
+		border-radius: 999px;
+		background: #00000022;
+		/* overflow: hidden; */
+
+		&::after {
+			content: '';
+			display: block;
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 0%;
+			height: 100%;
+			background: lightblue;
+			border-radius: 999px;
+			z-index: 1;
+			animation: fill-progress linear both;
+			animation-timeline: scroll();
+		}
+	}
+}
+
+@keyframes fill-progress {
+	from {
+		width: 0%;
+	}
+	to {
+		width: 100%;
+	}
+}
+
+@keyframes collapse {
+	to {
+		padding-top: 0;
+		font-size: 18px;
+	}
+}
+
+.fixed-container {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 10;
+
+	svg {
+		/* animation: move-right linear both;
+		animation-timeline: scroll(); */
+
+		path {
+			stroke-dasharray: 4550;
+			stroke-dashoffset: 4550;
+			animation: fill-line ease-in both;
+			animation-timeline: scroll();
+			animation-range: 50% contain;
+		}
+	}
+}
+
+@keyframes fill-line {
+	0% {
+		stroke-dashoffset: 4550;
+	}
+	100% {
+		stroke-dashoffset: 0;
+	}
+}
+
+@keyframes move-right {
+	0% {
+		transform: translateX(0) rotate(0deg);
+	}
+	100% {
+		transform: translateX(50vw) rotate(135deg);
+	}
+}
+
+.mock-container {
+
+}
+
+.square {
+	width: 150px;
+	height: 150px;
+	background-color: red;
+	animation: move-right ease both;
+	animation-timeline: view();
+	animation-range: 50% contain;
+}
+
+.mock {
+	margin-bottom: 4em;
+	opacity: 0.3;
+	color: white;
+
+	p {
+		max-width: 70ch;
+	}
+}

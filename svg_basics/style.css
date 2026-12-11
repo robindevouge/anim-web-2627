@@ -1,0 +1,36 @@
+/* Default body style to center children (remove if necessary) */
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100dvh;
+}
+
+svg {
+	border: 3px dashed lightcoral
+}
+
+/* svg > * {
+	fill: lightblue;
+	fill:rgb(0, 255, 0);
+	fill-opacity: 0.5;
+	stroke: lightblue;
+	stroke-width: 10;
+	stroke-opacity: 0.5;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-dasharray: 20;
+	stroke-dashoffset: 20;
+} */
+
+.line {
+	stroke-dasharray: 100;
+	stroke-dashoffset: 100;
+	transition: stroke-dashoffset 2s ease;
+}
+
+svg:hover {
+	.line {
+		stroke-dashoffset: 0 !important;
+	}
+}
