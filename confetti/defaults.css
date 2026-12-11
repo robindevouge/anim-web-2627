@@ -1,0 +1,26 @@
+/* Default styles unrelated to the exercise, edit as needed */
+
+html {
+	box-sizing: border-box;
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: inherit;
+	}
+}
+
+body {
+	margin: 0;
+	background: #f6f4f3;
+	font-family: 'Helvetica Neue', 'Helvetica', sans-serif;
+	color: #202024;
+
+	/* Center children */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 15svh;
+	min-height: 100svh;
+}

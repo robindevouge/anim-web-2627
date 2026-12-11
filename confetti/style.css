@@ -1,0 +1,88 @@
+.confetti {
+	/* button styles */
+	padding: 1em 1.5em;
+	border: 0;
+	border-radius: 999px;
+	background: #72b4fd;
+	text-transform: uppercase;
+	font-weight: bold;
+	color: white;
+
+	/* required styles */
+	position: relative;
+
+	/* confetti default */
+	i {
+		--hue: random(0, 360);
+		display: block;
+		width: 10px;
+		height: 10px;
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		background: hsl(var(--hue), 80%, 50%); /* random color */
+		transform: translate(-50%, -50%);
+		z-index: -1;
+	}
+
+	&.active {
+		i {
+			transform: translate(random(-90px, 90px), random(-120px, -40px)) rotate(random(0deg, 90deg));
+			opacity: 0;
+			/* not on default because reset must be instant */
+			transition: 0.5s ease-out;
+			transition-property: transform, opacity;
+		}
+	}
+}
+
+.check {
+	position: relative;
+
+	.check__input {
+		width: 0;
+		height: 0;
+	}
+
+	.check__label {
+		/* button styles */
+		padding: 1em 1.5em;
+		border: 2px solid #72b4fd;
+		border-radius: 999px;
+		background: transparent;
+		text-transform: uppercase;
+		font-weight: bold;
+		color: #72b4fd;
+	}
+
+	i {
+		--hue: random(0, 360);
+		display: block;
+		width: 10px;
+		height: 10px;
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		background: hsl(var(--hue), 80%, 50%); /* random color */
+		transform: translate(-50%, -50%);
+		z-index: -1;
+		visibility: hidden;
+	}
+
+	.check__input:checked {
+		& ~ .check__label {
+			background: #72b4fd;
+			color: white;
+			transition: all .2s;
+		}
+
+		& ~ i {
+			visibility: visible;
+			transform: translate(random(-90px, 90px), random(-120px, -40px)) rotate(random(0deg, 90deg));
+			opacity: 0;
+			/* not on default because reset must be instant */
+			transition: 0.5s ease-out;
+			transition-property: transform, opacity;
+		}
+	}
+}
